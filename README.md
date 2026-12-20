@@ -1,31 +1,48 @@
-# Yash Vaghasiya — Digital Marketing Portfolio
+# Yash Vaghasiya
 
-A clean, minimal portfolio with subtle futuristic details, built using plain HTML, CSS, and JavaScript.
+### SEO Executive | Digital Marketing Enthusiast | AI Automation Learner
 
-## Run locally
-1. Extract this ZIP.
-2. Open the folder in Visual Studio Code.
-3. Open `index.html` in a browser, or use the Live Server extension.
+Welcome to my portfolio!
 
-## Personalize before publishing
-Search and replace:
-- `yash@example.com` with your real email address.
-- LinkedIn and GitHub URLs with your actual profile URLs.
-- `Add your college/university name` with your institution.
-- Add the SEO Executive organization, dates, and accurate responsibilities.
-- Add specific social platforms and responsibilities.
-- Add case studies, screenshots, and verified campaign outcomes when you have permission to share them.
+I'm Yash Vaghasiya, a BCA graduate passionate about SEO,
+digital marketing, content creation, and AI-powered automation.
 
-The portfolio intentionally does not invent campaign results, client names, rankings, reach, or performance metrics. Keep claims accurate and remove any section that does not reflect your experience.
+## About Me
 
-## Files
-- `index.html` — content and sections
-- `style.css` — visual design, responsive layout, and animations
-- `script.js` — mobile navigation and current year
+I have practical experience in SEO and social media management.
+I'm continuously learning new technologies and exploring
+ways to combine digital marketing with AI automation.
 
-No framework or build process is required. Google Fonts need an internet connection; the site otherwise works as a local static website.
-# yash-vaghasiya
-# yash-vaghasiya
-# yash-vaghasiya
-# yash-vaghasiya
-# yash-vaghasiya
+## Professional Experience
+
+- 3 Months SEO Experience
+- 3 Months Social Media Management Experience
+
+## Skills
+
+- Search Engine Optimization (SEO)
+- Keyword Research
+- On-Page SEO
+- Technical SEO Fundamentals
+- Google Search Console
+- Social Media Management
+- Content Optimization
+- Answer Engine Optimization (AEO)
+- Generative Engine Optimization (GEO)
+- AI & Marketing Automation
+
+## Contact Information
+
+- **Phone:** 7043979905
+- **Email:** [yvaghasiya83@gmail.com](mailto:yvaghasiya83@gmail.com)
+- **Resume:** [View / Download My Resume](https://drive.google.com/file/d/1wACDLk5-YBuQdovvfCD95Jdx_LyFbU3s/view?usp=sharing)
+
+## Career Objective
+
+Looking for opportunities in SEO, digital marketing,
+and AI-powered marketing automation where I can
+contribute my skills and continue growing professionally.
+
+---
+
+**Thank you for visiting my portfolio!**
